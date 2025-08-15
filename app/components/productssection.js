@@ -9,7 +9,7 @@ export default function ProductsSection() {
       fpo: "WheatFarmers United",
       region: "Punjab",
       price: "₹65/kg",
-      image: "/wheat.jpg",
+      image: "/wheat (2)-min.jpg",
     },
     {
       name: "Organic Cotton",
@@ -19,7 +19,7 @@ export default function ProductsSection() {
       fpo: "CottonGrowers Collective",
       region: "Gujarat",
       price: "₹145/kg",
-      image: "/cotton.jpg",
+      image: "/cotton-min.jpg",
     },
     // Horticulture Section
     {
@@ -101,7 +101,7 @@ export default function ProductsSection() {
       fpo: "FreshFruit",
       region: "Himachal Pradesh",
       price: "₹95/bottle",
-      image: "/apple juice.jpg",
+      image: "/apple juice-min.jpg",
     },
   ]
 
