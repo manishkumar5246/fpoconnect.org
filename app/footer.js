@@ -7,7 +7,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <img src="/logo2.png" alt="FPOConnect Logo" className="h-20 w-20 p-1" />
-              <span className="text-xl font-bold">FPOConnect</span>
+              <span className="text-xl font-bold">FPOConnectIndia</span>
             </div>
             <p className="text-gray-300 mb-4">
               Empowering small and marginal farmers through digital value chain enhancement.
@@ -47,8 +47,9 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4">Contact & Partnerships</h3>
             <div className="text-gray-300 space-y-2">
               <p>For partnerships and advertising opportunities:</p>
-              <p className="text-yellow-300">partnerships@fpoconnect.in</p>
-              <p className="text-yellow-300">+91-XXXX-XXXXXX</p>
+              <p className="text-yellow-300">contact@fpoconnect.org</p>
+              <p className="text-yellow-300">+91-9897891511</p>
+              <p className="text-yellow-300">fpoconnectindia@gmail.com</p>
             </div>
           </div>
         </div>
